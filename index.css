@@ -2,25 +2,615 @@
   margin: 0;
   padding: 0;
 }
-#page {
-  width: 100vw;
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-  background-color: black;
-  align-items: center;
-}
-#title-col {
+#first {
   width: 100vw;
   height: 44px;
-  background-color: rgba(29, 29, 31, 0.8);
+  display: flex;
+  background-color: white;
+  position: fixed;
+}
+#part1 {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+#apple {
+  display: inline-block;
+  background-image: url(./Item\ →\ Link\ -\ Apple.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  height: 28px;
+  width: 28px;
+}
+.header {
+  font-size: 18px;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.8);
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+#search-logo {
+  background-image: url(./Item\ →\ Button\ -\ Search\ apple.com.png);
+  width: 28px;
+  height: 43px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+#shop-logo {
+  background-image: url(./Vector.png);
+  background-size: cover;
+  width: 14px;
+  height: 16px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+#second {
+  width: 100vw;
+  height: 96px;
+  display: flex;
+  align-items: end;
+  background-color: white;
+}
+#part2 {
+  width: 1920px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 44px;
+}
+#global {
+  font-size: 18px;
+  font-weight: 400;
+  color: rgba(29, 29, 31, 1);
+}
+#biggest {
+  width: 100vw;
+  height: 6000px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+#third {
+  width: 100vw;
+  height: 2100px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  gap: 12px;
+  align-items: center;
+}
+.background {
+  background-size: cover;
+  width: 1920px;
+  height: 692px;
   display: flex;
 
   justify-content: center;
 }
-#title-con {
-  width: 973px;
+#part3 {
+  background-image: url(./16pro.png);
+  padding-top: 55px;
+}
+.container {
+  width: 405px;
+  height: 172px;
+}
+
+.pro-text {
+  width: 405px;
+  height: 60px;
+  align-items: center;
+  text-align: center;
+  color: rgba(245, 245, 247, 1);
+  font-weight: 400;
+  font-size: 52px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.hello {
+  width: 405px;
+  height: 32px;
+  align-items: center;
+  text-align: center;
+  color: rgba(245, 245, 247, 1);
+  font-weight: 300;
+  font-size: 24px;
+}
+.learn-more {
+  width: 207px;
+  height: 44px;
+  margin-left: 99px;
+  margin-top: 20px;
+  display: flex;
+  gap: 16px;
+}
+.learn {
+  width: 123px;
+  height: 44px;
+  border-radius: 30px;
+  align-content: center;
+  text-align: center;
+  font-size: 16px;
+}
+#sixteenpro {
+  background-color: rgba(0, 113, 227, 1);
+  color: rgba(255, 255, 255, 1);
+}
+.buy {
+  width: 68px;
+  height: 44px;
+  border: 2px solid rgba(41, 151, 255, 1);
+  border-radius: 30px;
+  align-content: center;
+  text-align: center;
+  font-size: 16px;
+  color: rgba(41, 151, 255, 1);
+}
+#pro {
+  border: 2px solid rgba(41, 151, 255, 1);
+  color: rgba(41, 151, 255, 1);
+}
+#part4 {
+  background-image: url(./Figure.png);
+  padding-top: 55px;
+}
+#sixteen {
+  background-color: rgba(255, 255, 255, 1);
+  color: rgba(0, 0, 0, 1);
+}
+#engiin {
+  border: 2px solid rgba(255, 255, 255, 1);
+  color: rgba(255, 255, 255, 1);
+}
+#part5 {
+  background-image: url(./alim.png);
+}
+#hoyr {
+  margin-top: 446px;
+  justify-content: center;
+}
+#shop-gifts-con {
+  background-color: rgba(0, 113, 227, 1);
+  border-radius: 30px;
+  width: 114px;
   height: 44px;
   display: flex;
-  background-color: aquamarine;
+  text-align: center;
+  margin-left: 145px;
+  margin-top: 16px;
+}
+#gift {
+  color: rgba(0, 0, 0, 1);
+}
+#holiday {
+  color: rgba(0, 0, 0, 1);
+}
+#shop-gifts {
+  color: white;
+  font-weight: 100;
+}
+.zurgaa {
+  width: 942px;
+  height: 580px;
+  background-size: cover;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.zuragnuud {
+  height: 580px;
+  /* gap: 12px; */
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  background-repeat: no-repeat;
+}
+#one {
+  background-image: url(./neg.png);
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 200px;
+}
+#two {
+  background-image: url(./hoyr.png);
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+#three {
+  background-image: url(./gurav.png);
+  display: flex;
+  align-items: center;
+}
+#four {
+  background-image: url(./Background\ \(1\).png);
+  display: flex;
+  align-items: center;
+}
+#five {
+  background-image: url(./tav.png);
+
+  display: flex;
+  align-items: center;
+}
+#six {
+  background-image: url(./laive.png);
+  display: flex;
+  align-items: center;
+}
+#ipadair {
+  width: 430px;
+  height: 33px;
+  margin-left: 40px;
+}
+#ipadlogo {
+  background-image: url(./laive2.png);
+  width: 143px;
+  height: 33px;
+}
+#two-size {
+  width: 322px;
+  height: 25px;
+  font-size: 18px;
+  color: rgba(29, 29, 31, 1);
+}
+#learn-more-ipad {
+  width: 207px;
+  height: 44px;
+  gap: 16px;
+  display: flex;
+}
+#airpods-pro-2 {
+  width: 238px;
+  height: 44px;
+  font-size: 36px;
+  color: rgba(245, 245, 247, 1);
+  margin-left: 15px;
+}
+#feature2 {
+  width: 370px;
+  height: 25px;
+  font-size: 18px;
+  color: rgba(245, 245, 247, 1);
+  font-weight: lighter;
+}
+
+.alim-watch {
+  width: 160px;
+  height: 39px;
+  gap: 8px;
+  display: flex;
+  flex-direction: row;
+}
+.ashigla-alim {
+  width: 27px;
+  height: 32px;
+  background-image: url(./haralim.png);
+  background-size: cover;
+}
+.ashigla-neg {
+  width: 127px;
+  height: 39px;
+  font-size: 32px;
+  font-weight: 700;
+}
+.series {
+  width: 152px;
+  height: 18px;
+  display: flex;
+  text-align: center;
+  margin-left: 30px;
+}
+.series-text {
+  font-size: 15px;
+  font-weight: bold;
+  color: rgba(0, 0, 0, 1);
+}
+.classic {
+  width: 322px;
+  height: 25px;
+  font-size: 18px;
+  font-weight: lighter;
+  display: flex;
+  text-align: center;
+}
+#ashigla-learn {
+  width: 207px;
+  height: 44px;
+  display: flex;
+  gap: 16px;
+  margin-left: -23px;
+}
+#trade {
+  width: 150px;
+}
+#tsag {
+  width: 35px;
+  height: 35px;
+}
+#credit {
+  height: 50px;
+  margin-left: -44px;
+}
+.get-your-estimate {
+  width: 322px;
+  height: 53px;
+  display: flex;
+}
+.tsenher {
+  width: 167px;
+  height: 40px;
+  border-radius: 30px;
+  background-color: rgba(0, 113, 227, 1);
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#card {
+  height: 50px;
+  padding-left: 30px;
+}
+#tsag1 {
+  width: 35px;
+  height: 35px;
+}
+.movie-slider {
+  display: flex; /* Forces all children to stand in a single line */
+  overflow-x: auto; /* Adds horizontal scrolling when content leaks out */
+  overflow-y: hidden; /* Keeps it locked vertically so it never scrolls up/down */
+  width: 100%; /* Fits to your screen size */
+  gap: 15px; /* Puts a neat spacing gap between your banners */
+  scroll-behavior: smooth; /* Makes manual snapping/scrolling feel buttery smooth */
+}
+
+/* Give your individual cards a fixed massive size so they are forced to overflow */
+.movie-card {
+  flex-shrink: 0;
+}
+
+/* Example background assignments */
+.pic-one {
+  background: url("./scroll1.jpg") center/cover;
+  width: 1250px;
+  height: 668px;
+}
+.pic-two {
+  background: url("./scroll2.jpg") center/cover;
+  width: 1250px;
+  height: 668px;
+}
+.pic-three {
+  background: url("./scroll3.jpg") center/cover;
+  width: 1250px;
+  height: 668px;
+}
+#tablist {
+  width: 200px;
+  height: 8px;
+  display: flex;
+  gap: 14px;
+  margin-left: 850px;
+}
+.buurunhii {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.42);
+}
+#buurunhii1 {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+#last {
+  width: 1920px;
+  height: 292px;
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+}
+.lastplz {
+  width: 417px;
+  height: 236px;
+  flex-shrink: 0;
+  display: flex;
+  background-size: contain;
+}
+#yoga1 {
+  background-image: url(./yoga1.png);
+  padding-top: 198px;
+
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+#improve {
+  width: 225px;
+  height: 18px;
+  font-size: 14px;
+  font-weight: bold;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  color: white;
+  margin-left: 15px;
+}
+#weeknd {
+  background-color: rgba(27, 38, 50, 1);
+  display: flex;
+  align-items: center;
+  padding-left: 15px;
+}
+#weekndzurag {
+  background-image: url(./weeknd2.png);
+  background-size: contain;
+  width: 196px;
+  height: 170px;
+  background-repeat: no-repeat;
+}
+#randb {
+  width: 62px;
+  height: 18px;
+  font-size: 14px;
+  margin-left: -6px;
+  color: rgba(255, 255, 255, 1);
+}
+#nba {
+  background-image: url(./nba3.png);
+  background-repeat: no-repeat;
+  padding-top: 198px;
+}
+.arcade {
+  width: 197pxpx;
+  height: 18px;
+  font-size: 14px;
+  font-weight: bold;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  color: white;
+  margin-left: 15px;
+}
+#strength {
+  background-image: url(./kim4.png);
+  background-repeat: no-repeat;
+  padding-top: 198px;
+}
+#sushi {
+  background-image: url(./sushi.jpg);
+  background-repeat: no-repeat;
+}
+#fourth {
+  width: 100vw;
+  /* height: 1764px; */
+  /* display: flex; */
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, 1fr);
+}
+/* #fourth-con {
+  width: 1920px;
+  height: 1764px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-left: 30px;
+} */
+#balai1 {
+  height: 150px;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 58px;
+}
+#plz {
+  height: 150px;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 400px;
+  margin-left: 180px;
+}
+.ashigla {
+  width: 332px;
+  height: 146px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: absolute;
+  margin-top: 58px;
+  margin-left: 230px;
+}
+#plz3 {
+  margin-left: 170px;
+}
+#plz4 {
+  margin-left: 35px;
+}
+#plz5 {
+  margin-left: -1px;
+}
+.buy:hover {
+  background-color: rgba(0, 113, 227, 1);
+  color: rgba(255, 255, 255, 1);
+}
+.buy:hover #pro {
+  color: rgba(255, 255, 255, 1);
+}
+#saaral {
+  width: 100%;
+  height: 800px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  justify-content: center;
+  margin-top: 80px;
+  padding-left: 150px;
+  gap: 30px;
+}
+#saaral-zuraas {
+  width: 1500px;
+  background-color: gray;
+  height: 1px;
+}
+#yagaan {
+  width: 1500px;
+  height: 700px;
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+.marcus {
+  width: 260;
+  height: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 25px;
+  color: gray;
 }
