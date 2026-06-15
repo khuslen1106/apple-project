@@ -1,6 +1,7 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 #first {
   width: 100vw;
@@ -12,6 +13,14 @@
 #part1 {
   width: 100%;
   height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+#part11 {
+  height: 44px;
+  width: 25%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -43,6 +52,14 @@
     "Open Sans",
     "Helvetica Neue",
     sans-serif;
+}
+#hoyr-zuraas {
+  width: 18px;
+  height: 18px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-image: url(./hoyrzuraas.png);
+  display: none;
 }
 #search-logo {
   background-image: url(./Item\ →\ Button\ -\ Search\ apple.com.png);
@@ -83,7 +100,7 @@
 }
 #biggest {
   width: 100vw;
-  height: 6000px;
+  /* height: 6000px; */
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -148,10 +165,12 @@
   align-content: center;
   text-align: center;
   font-size: 16px;
+  border-radius: 30px;
 }
 #sixteenpro {
   background-color: rgba(0, 113, 227, 1);
   color: rgba(255, 255, 255, 1);
+  border-radius: 30px;
 }
 .buy {
   width: 68px;
@@ -239,6 +258,9 @@
   display: flex;
   align-items: center;
 }
+#emegtei {
+  display: none;
+}
 #three {
   background-image: url(./gurav.png);
   display: flex;
@@ -260,27 +282,30 @@
   display: flex;
   align-items: center;
 }
-#ipadair {
+.ipadair {
   width: 430px;
   height: 33px;
   margin-left: 40px;
 }
-#ipadlogo {
+.ipadlogo {
   background-image: url(./laive2.png);
   width: 143px;
   height: 33px;
 }
-#two-size {
+.two-size {
   width: 322px;
   height: 25px;
   font-size: 18px;
   color: rgba(29, 29, 31, 1);
+  margin-top: 15px;
 }
-#learn-more-ipad {
+.learn-more-ipad {
   width: 207px;
   height: 44px;
   gap: 16px;
   display: flex;
+  justify-content: center;
+  margin-top: 9px;
 }
 #airpods-pro-2 {
   width: 238px;
@@ -387,7 +412,9 @@
   gap: 15px; /* Puts a neat spacing gap between your banners */
   scroll-behavior: smooth; /* Makes manual snapping/scrolling feel buttery smooth */
 }
-
+.desktop-only {
+  display: flex;
+}
 /* Give your individual cards a fixed massive size so they are forced to overflow */
 .movie-card {
   flex-shrink: 0;
@@ -414,7 +441,7 @@
   height: 8px;
   display: flex;
   gap: 14px;
-  margin-left: 850px;
+  position: absolute;
 }
 .buurunhii {
   width: 8px;
@@ -426,7 +453,7 @@
   background-color: rgba(0, 0, 0, 0.8);
 }
 #last {
-  width: 1920px;
+  width: 100vw;
   height: 292px;
   display: flex;
   gap: 16px;
@@ -539,12 +566,12 @@
   gap: 12px;
   padding-left: 30px;
 } */
-#balai1 {
+.balai1 {
   height: 150px;
   position: absolute;
   display: flex;
   flex-direction: column;
-  gap: 9px;
+
   margin-top: 58px;
 }
 #plz {
@@ -594,7 +621,7 @@
   gap: 30px;
 }
 #saaral-zuraas {
-  width: 1500px;
+  width: 100vw;
   background-color: gray;
   height: 1px;
 }
@@ -606,11 +633,147 @@
   gap: 40px;
 }
 .marcus {
-  width: 260;
+  width: 260px;
   height: 700px;
   display: flex;
   flex-direction: column;
   gap: 10px;
   font-size: 25px;
   color: gray;
+}
+#airpod4 {
+  justify-content: center;
+  gap: 6px;
+  display: none;
+  background: url(./airpod4.png);
+  background-size: cover;
+  position: relative;
+}
+.tablet1 {
+  width: 241px;
+  height: 161px;
+  margin-top: 325px;
+  margin-left: 90px;
+}
+.tablet1-1 {
+  width: 241px;
+  height: 36px;
+  font-size: 30px;
+  font-weight: bold;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  /* position: absolute; */
+}
+.tablet1-2 {
+  width: 241px;
+  height: 69px;
+  font-size: 18px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  text-align: center;
+  color: white;
+}
+.tablet1-3 {
+  width: 241px;
+  height: 36px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+.tablet1-3-1 {
+  width: 107px;
+  height: 36px;
+  border-radius: 30px;
+  background-color: rgba(0, 113, 227, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  color: white;
+}
+.tablet1-3-2 {
+  width: 66px;
+  height: 36px;
+  border-radius: 30px;
+  border: 2px solid rgba(0, 113, 227, 1);
+  color: rgba(0, 113, 227, 1);
+  font-size: 14px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Robeto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#part5replace {
+  display: none;
+}
+#balai1-1 {
+  display: none;
+}
+#sixteenpro1 {
+  background-color: rgba(0, 113, 227, 1);
+  color: rgba(255, 255, 255, 1);
+  border-radius: 30px;
+}
+#airpod4 {
+  display: none;
+}
+#career {
+  display: none;
+}
+.tablet-only {
+  display: none;
+}
+#tablist-container {
+  width: 100vw;
+  height: 8px;
+  display: flex;
+  justify-content: center;
+  position: relative;
 }

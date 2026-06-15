@@ -1,0 +1,440 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+  * {
+    font-family:
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      Oxygen,
+      Ubuntu,
+      Cantarell,
+      "Open Sans",
+      "Helvetica Neue",
+      sans-serif;
+  }
+  #first {
+    width: 100vw;
+    height: 48px;
+    display: flex;
+    background-color: white;
+    position: fixed;
+  }
+  #part1 {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    background-color: aqua;
+    justify-content: space-between;
+  }
+  #part11 {
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    gap: 16.5px;
+    margin-right: 17px;
+  }
+
+  #apple {
+    display: inline-block;
+    background-image: url(./Item\ →\ Link\ -\ Apple.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    height: 63px;
+    width: 28px;
+  }
+  .header {
+    font-size: 18px;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.8);
+    font-family:
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      Oxygen,
+      Ubuntu,
+      Cantarell,
+      "Open Sans",
+      "Helvetica Neue",
+      sans-serif;
+    display: none;
+  }
+  #hoyr-zuraas {
+    width: 18px;
+    height: 18px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-image: url(./hoyrzuraas.png);
+    display: flex;
+  }
+  #search-logo {
+    background-image: url(./Item\ →\ Button\ -\ Search\ apple.com.png);
+    width: 28px;
+    height: 43px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+  }
+  #shop-logo {
+    background-image: url(./Vector.png);
+    background-size: cover;
+    width: 14px;
+    height: 16px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+  }
+  #second {
+    width: 100vw;
+    height: 92px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    background-color: white;
+  }
+  #part2 {
+    width: 100vw;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 44px;
+    text-align: center;
+  }
+  #global {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(29, 29, 31, 1);
+  }
+  #biggest {
+    width: 100vw;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  #third {
+    width: 100vw;
+    height: 1974px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    gap: 12px;
+    align-items: center;
+  }
+  .background {
+    background-size: cover;
+    /* width: 100%; */
+    width: 100vw;
+    height: 650px;
+    display: flex;
+    background-size: contain;
+    background-repeat: no-repeat;
+    justify-content: center;
+  }
+  .container {
+    width: 405px;
+    height: 156px;
+  }
+  .pro-text {
+    width: 405px;
+    height: 60px;
+    align-items: center;
+    text-align: center;
+    color: rgba(245, 245, 247, 1);
+    font-weight: 400;
+    font-size: 42px;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .hello {
+    width: 405px;
+    height: 32px;
+    align-items: center;
+    text-align: center;
+    color: rgba(245, 245, 247, 1);
+    font-weight: 300;
+    font-size: 22px;
+  }
+  .learn-more {
+    width: 207px;
+    height: 44px;
+    margin-left: 99px;
+    margin-top: 20px;
+    display: flex;
+    gap: 16px;
+  }
+  .learn {
+    width: 123px;
+    height: 44px;
+    border-radius: 30px;
+    align-content: center;
+    text-align: center;
+    font-size: 16px;
+  }
+  #sixteenpro {
+    background-color: rgba(0, 113, 227, 1);
+    color: rgba(255, 255, 255, 1);
+  }
+  .buy {
+    width: 68px;
+    height: 44px;
+    border: 2px solid rgba(41, 151, 255, 1);
+    border-radius: 30px;
+    align-content: center;
+    text-align: center;
+    font-size: 16px;
+    color: rgba(41, 151, 255, 1);
+  }
+  #pro {
+    border: 2px solid rgba(41, 151, 255, 1);
+    color: rgba(41, 151, 255, 1);
+  }
+  #part3 {
+    padding-top: 55px;
+    background: url(./16pro.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+  }
+  #part4 {
+    padding-top: 55px;
+    background: url(./Figure.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+  }
+  #part5 {
+    background: url(./neg.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    position: relative;
+  }
+  .ipadair {
+    width: 430px;
+    height: 33px;
+    margin-left: 40px;
+  }
+  .ipadlogo {
+    background-image: url(./laive2.png);
+    width: 143px;
+    height: 33px;
+  }
+  .two-size {
+    width: 322px;
+    height: 25px;
+    font-size: 18px;
+    color: rgba(29, 29, 31, 1);
+  }
+  .learn-more-ipad {
+    width: 207px;
+    height: 44px;
+    gap: 16px;
+    display: flex;
+  }
+  #hoyr {
+    display: none;
+  }
+  #balai1-1 {
+    display: flex;
+    width: 229px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+  }
+  #two-class-1 {
+    font-size: 22px;
+  }
+  #learnmore1 {
+    margin-left: 16px;
+  }
+  #airpod4 {
+    display: flex;
+  }
+  #one {
+    display: none;
+  }
+  #two {
+    display: none;
+  }
+  #three {
+    background-image: url(./watch2.jpg);
+  }
+  #emegtei {
+    background-image: url(./emegtei.png);
+    background-position: center;
+    display: flex;
+    align-items: center;
+  }
+  #hardware {
+    width: 257px;
+    height: 168px;
+    margin-top: 50px;
+  }
+  #applefor {
+    width: 257px;
+    height: 72px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family:
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      Oxygen,
+      Ubuntu,
+      Cantarell,
+      "Open Sans",
+      "Helvetica Neue",
+      sans-serif;
+  }
+  #software {
+    width: 257px;
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: lighter;
+    font-family:
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      Oxygen,
+      Ubuntu,
+      Cantarell,
+      "Open Sans",
+      "Helvetica Neue",
+      sans-serif;
+  }
+
+  #hetsuulearn {
+    width: 257px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+  }
+  #hetsuumore {
+    width: 107px;
+    height: 36px;
+    border-radius: 30px;
+    text-align: center;
+    background-color: rgba(0, 113, 227, 1);
+    color: white;
+    font-size: 14px;
+    align-content: center;
+  }
+  #career {
+    background-image: url(./career.jpg);
+    background-position: center;
+    display: flex;
+    align-items: center;
+  }
+  #carrier {
+    width: 314px;
+    height: 152px;
+    margin-top: 346px;
+  }
+  #carrierdeals {
+    width: 314px;
+    height: 36px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+  }
+  #newiPhone {
+    width: 314px;
+    height: 60px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: normal;
+  }
+  #findyourdeal {
+    width: 314px;
+    height: 36px;
+    display: flex;
+    align-content: center;
+    margin-top: 1px;
+    justify-content: center;
+  }
+  #findyourdealblue {
+    width: 126px;
+    height: 36px;
+    text-align: center;
+    background-color: rgba(0, 113, 227, 1);
+    color: white;
+    font-size: 14px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #six {
+    display: none;
+  }
+  #tablist {
+    display: flex;
+  }
+  .tablet-only {
+    display: flex;
+  }
+  .desktop-only {
+    display: none;
+  }
+  .pic-four {
+    background: url("./jijig2.jpg") center/cover;
+    width: 768px;
+    height: 450px;
+  }
+  .pic-five {
+    background: url("./jijig3.jpg") center/cover;
+    width: 768px;
+    height: 450px;
+  }
+  .pic-six {
+    background: url("./ny3.jpg") center/cover;
+    width: 768px;
+    height: 450px;
+  }
+  .pic-seven {
+    background: url("./ny4.jpg") center/cover;
+    width: 768px;
+    height: 450px;
+  }
+  .pic-eight {
+    background: url("./ny5.jpg") center/cover;
+    width: 768px;
+    height: 450px;
+  }
+  .pic-nine {
+    background: url("./ny1.jpg") center/cover;
+    width: 768px;
+    height: 450px;
+  }
+  .pic-ten {
+    background: url("./jijig6.jpg") center/cover;
+    width: 768px;
+    height: 450px;
+  }
+  .pic-eleven {
+    background: url("./ny2.jpg") center/cover;
+    width: 768px;
+    height: 450px;
+  }
+  .pic-twelve {
+    background: url("./jijig3.jpg") center/cover;
+    width: 768px;
+    height: 450px;
+  }
+}
